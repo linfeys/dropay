@@ -1,6 +1,10 @@
 {
-const valido=l=>Array.isArray(l)&&l.every(x=>x&&typeof x.nome==='string'&&Number.isInteger(x.pago)&&x.pago>=0&&Array.isArray(x.vendas)&&x.vendas.every(v=>Number.isInteger(v)&&v>0));
-let itens=ler('carteira',[]); if(!valido(itens)) itens=[];
+// A copia pode vir de qualquer arquivo: so passam os campos conhecidos, com o tipo certo
+const int=(v,min,max)=>Number.isInteger(v)&&v>=min&&v<=max;
+const valido=l=>Array.isArray(l)&&l.length<=1000&&l.every(x=>x&&typeof x.nome==='string'&&x.nome.length<=200&&int(x.pago,0,1e6)&&Array.isArray(x.vendas)&&x.vendas.length<=200&&x.vendas.every(v=>int(v,1,1e6))
+  &&(x.id===undefined||int(x.id,1,1e9))&&(x.caem===undefined&&x.volta===undefined||int(x.caem,1,20)&&int(x.volta,0,1e6)));
+const limpar=l=>l.map(({id,nome,pago,vendas,caem,volta})=>({id,nome,pago,vendas,caem,volta}));
+let itens=ler('carteira',[]); itens=valido(itens)?limpar(itens):[];
 const erro=t=>$('#erro').textContent=t, soma=l=>l.reduce((a,b)=>a+b,0);
 // A estimativa fica guardada como estava no dia em que o jogo entrou
 const esperado=x=>x.caem?Math.round(x.volta/x.caem*Math.min(x.vendas.length,x.caem)):null;
@@ -43,7 +47,7 @@ $('#arquivo').onchange=async e=>{
   const f=e.target.files[0];e.target.value='';if(!f)return;let l;try{l=JSON.parse(await f.text())}catch{}
   if(!valido(l)) return erro('Esse arquivo não é uma cópia da carteira.');
   if(itens.length&&!confirm('Trocar a carteira atual pela cópia?')) return;
-  erro('');itens=l;guardar();
+  erro('');itens=limpar(l);guardar();
 };
 rodapeData(DADOS.coletado,DADOS.coletadoJogos);mostrar();
 }

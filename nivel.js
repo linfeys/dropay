@@ -2,6 +2,7 @@
 const xpDe=n=>100*Math.ceil(n/10); // XP para sair do nivel n-1 e chegar no n
 const feitas=ler('insignias-feitas',{}), VEZES=5;
 let meta=ler('meta',{de:8,ate:15,xp:null});
+if(![meta?.de,meta?.ate].every(Number.isInteger)||!(meta.xp===null||Number.isInteger(meta.xp))) meta={de:8,ate:15,xp:null};
 function xpTotal({de,ate,xp}){let s=xp??xpDe(de+1);for(let n=de+2;n<=ate;n++)s+=xpDe(n);return s}
 function nivelCom({de,xp},ganho){let n=de,p=xp??xpDe(de+1);while(ganho>=p){ganho-=p;n++;p=xpDe(n+1)}return n}
 function plano(m){
