@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carteira - Dropay</title>
+<meta name="description" content="Anote o que pagou nos jogos e quanto recebeu pelas cartas. Compare com a volta estimada.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="folha topo">
+  <a class="nome" href="./">Dropay</a>
+  <nav aria-label="Páginas"><a href="./">Jogos</a><a href="nivel.html">Subir de nível</a><a href="carteira.html" aria-current=page>Carteira</a></nav>
+  <p id="data"></p>
+</header>
+<main>
+  <section class="folha pagina">
+    <h1>Carteira</h1>
+    <p>Anote o que pagou em cada jogo e quanto recebeu por carta. A conta mostra se a volta foi igual à estimada.</p>
+    <form id="novo" class="campos">
+      <label class="largo">Jogo <input id="jogo" list="jogos" autocomplete="off" maxlength="80"></label><datalist id="jogos"></datalist>
+      <label>Preço que pagou <input id="pago" inputmode="decimal" autocomplete="off" maxlength="9"></label>
+      <button>Adicionar</button>
+    </form>
+    <p id="erro" role="alert"></p>
+    <div id="resumo" aria-live="polite"></div>
+    <div id="lista"></div>
+    <div class="copia"><p class="sub">Tudo fica salvo só neste navegador. Se limpar os dados dele, a carteira some. Baixe uma cópia para garantir.</p>
+      <button type="button" id="baixar">Baixar cópia</button><label for="arquivo">Abrir cópia</label><input id="arquivo" type="file" accept=".json,application/json"></div>
+  </section>
+</main>
+<footer class="folha"><p>Projeto de fã, feito com ajuda de IA. Sem ligação com a Valve ou a Steam. Capas e cartas são dos donos de cada jogo.</p></footer>
+<script src="dados.js"></script><script src="insignias.js"></script><script src="comum.js"></script><script src="carteira.js"></script>
+</body>
+</html>

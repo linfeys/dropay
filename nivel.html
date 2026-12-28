@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subir de nível - Dropay</title>
+<meta name="description" content="Diga seu nível na Steam e onde quer chegar. Veja as insígnias mais baratas para chegar lá, em reais.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="folha topo">
+  <a class="nome" href="./">Dropay</a>
+  <nav aria-label="Páginas"><a href="./">Jogos</a><a href="nivel.html" aria-current=page>Subir de nível</a><a href="carteira.html">Carteira</a></nav>
+  <p id="data"></p>
+</header>
+<main class="meta">
+  <section class="folha pagina">
+    <h1>Subir de nível</h1>
+    <form id="meta" class="campos">
+      <label>Seu nível <input id="de" inputmode="numeric" autocomplete="off" maxlength="4"></label>
+      <label>Nível que quer <input id="ate" inputmode="numeric" autocomplete="off" maxlength="4"></label>
+      <label>XP que falta para o próximo <input id="xp" inputmode="numeric" autocomplete="off" maxlength="5" placeholder="opcional"></label>
+      <button>Calcular</button>
+    </form>
+    <p id="erro" role="alert"></p>
+    <div id="resumo" aria-live="polite"></div>
+    <p class="nota">Custo estimado pelo menor anúncio de cada carta. Comprando várias iguais, as próximas podem sair mais caras. Não precisa ter o jogo para montar a insígnia.</p>
+    <div class="linha cabeca" aria-hidden="true"><span></span><span>Insígnia</span><span>Cartas para comprar</span><span class="n">Cada insígnia</span><span class="n">Total</span><span class="n">Já fiz</span><span></span></div>
+    <div id="lista"></div>
+  </section>
+  <section class="folha explica">
+    <h2>Como a conta é feita</h2>
+    <dl>
+      <div><dt>XP por nível</dt><dd>Até o nível 10, cada nível pede 100 XP. Do 11 ao 20, pede 200. Do 21 ao 30, pede 300, e assim por diante.</dd></div>
+      <div><dt>XP por insígnia</dt><dd>Cada conjunto completo vira uma insígnia e dá 100 XP. Dá para repetir o mesmo jogo até 5 vezes. As cartas usadas somem.</dd></div>
+      <div><dt>Caminho mais barato</dt><dd>Toda insígnia dá o mesmo XP, então a conta usa a mais barata até 5 vezes e passa para a próxima. Só entram conjuntos com o preço de todas as cartas conferido. Pode existir algum mais barato que ainda não conferi.</dd></div>
+      <div><dt>Conta limitada</dt><dd>Quem gastou menos de US$ 5 na loja da Steam fica no nível 0 e não usa o Mercado. Veja no <a href="https://help.steampowered.com/faqs/view/71D3-35C2-AD96-AA3A" target="_blank" rel="noopener">Suporte Steam</a>.</dd></div>
+    </dl>
+  </section>
+</main>
+<footer class="folha"><p>Projeto de fã, feito com ajuda de IA. Sem ligação com a Valve ou a Steam. Capas e cartas são dos donos de cada jogo.</p></footer>
+<script src="dados.js"></script><script src="insignias.js"></script><script src="comum.js"></script><script src="nivel.js"></script>
+</body>
+</html>
