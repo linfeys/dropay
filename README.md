@@ -2,6 +2,8 @@
 
 Jogos baratos da Steam e quanto as cartas de cada um devolvem, em reais. Para quem quer subir o nível da conta gastando pouco.
 
+**Site: https://dropay-cartas.vercel.app**
+
 ![Lista de jogos do Dropay](docs/lista.png)
 
 ## O que tem
