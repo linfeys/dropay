@@ -1,0 +1,29 @@
+name: Atualizar o preço dos jogos
+
+on:
+  schedule:
+    - cron: '23 9 * * *' # todo dia, 6h23 em Brasilia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: precos
+  cancel-in-progress: false
+
+jobs:
+  precos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 robo/precos.py
+      - name: Gravar se mudou
+        run: |
+          if ! git diff --quiet -- dados.js; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Atualiza o preço dos jogos' -- dados.js
+            git push
+          fi
