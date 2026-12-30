@@ -10,9 +10,10 @@ function plano(m){
   const linhas=conjuntos.map(c=>{const vezes=Math.min(falta,VEZES-(feitas[c.id]||0));falta-=vezes;soma+=vezes;return {c,vezes,nivel:nivelCom(m,soma*100)}});
   return {linhas,falta,soma,custo:linhas.reduce((s,l)=>s+l.vezes*l.c.custo,0)};
 }
+// A insignia muda de imagem a cada vez que e feita: mostra a que a pessoa tera no fim
 function linha({c,vezes,nivel}){
   const f=feitas[c.id]||0;
-  return `<article class="jogo"><div class="linha"><img class="capa" src="${esc(c.img)}" alt=""><div class="titulo"><b class="abre">${esc(c.nome)}</b><p class="sub">${vezes?`Faça ${vezes} ${vezes===1?'vez':'vezes'}: ${vezes*100} XP<br>Chega no nível ${nivel}`:f>=VEZES?'Já fez as 5 vezes':'Não precisa para esta meta'}</p></div>
+  return `<article class="jogo"><div class="linha"><img class="capa" src="${esc(c.img)}" alt=""><div class="titulo"><b class="abre">${esc(c.nome)}</b><p class="sub">${vezes?`Faça ${vezes} ${vezes===1?'vez':'vezes'}: ${vezes*100} XP<br>Chega no nível ${nivel}`:f>=VEZES?'Já fez as 5 vezes':'Não precisa para esta meta'}</p>${insignia(c,Math.max(1,f+vezes))}</div>
   <div class="fila soltas"><ol>${c.cartas.map(x=>`<li><a href="${esc(noMercado(x))}" target="_blank" rel="noopener" title="${esc(x.nome)}" aria-label="${esc(x.nome)}, ${rs(x.preco)}, abrir no Mercado">${arte(x.arte,'arte')}<span>${num(x.preco)}</span></a></li>`).join('')}</ol></div>
   <div class="n preco"><span class="rotulo">Cada insígnia</span>${num(c.custo)}</div><div class="n caixa-sobra"><span class="rotulo">Total</span><span class="saldo">${vezes?num(vezes*c.custo):'0,00'}</span></div>
   <label class="n fiz"><span class="rotulo">Já fiz</span><select data-id="${+c.id}" aria-label="Quantas vezes já fez a insígnia de ${esc(c.nome)}">${[0,1,2,3,4,5].map(n=>`<option ${n===f?'selected':''}>${n}</option>`).join('')}</select></label>

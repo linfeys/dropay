@@ -1,6 +1,6 @@
 {
 // Jogo fora da venda ou sem nenhuma carta com preco nao entra na lista
-const jogos=DADOS.jogos.filter(j=>!j.semPreco&&j.conferidas).map(j=>({...j,sobra:j.volta-j.preco,lenta:j.vendas[0]<5}));
+const jogos=DADOS.jogos.filter(j=>!j.semPreco&&j.conferidas).map(j=>({...j,sobra:j.volta-j.preco,lenta:j.vendas[0]<5,paradas:j.cartas.filter(c=>!c.vendas).length}));
 const meus=new Set(ler('ja-tenho',[]));
 const sinal=c=>(c>0?'+':c<0?'−':'')+num(c);
 let ordem='sobra', modo=ler('modo','retorno'), grana=ler('grana',1000), aberto=null;
@@ -31,11 +31,11 @@ function sorteio(j){
   return `<h3>Se o sorteio for ruim ou bom</h3>`+(e?`<table><thead><tr><th>Sorteio</th><th>Volta estimada</th><th>Sobra</th></tr></thead><tbody>${l(`Pior: só a mais barata, ${j.caem} vezes`,e.pior)+l('Média',j.volta)+l(`Melhor: só a mais cara, ${j.caem} vezes`,e.melhor)}</tbody></table><p class="sub">${e.pior>=j.preco?'Com esses preços, se paga até no pior sorteio.':'No pior sorteio, não se paga.'}</p>`:`<p class="sub">Falta o preço de ${j.total-j.conferidas} das ${j.total} cartas para saber o pior e o melhor caso.</p>`);
 }
 function vender(j){
-  const b=conjuntos[0], comprar=j.total-j.caem, cheio=j.conferidas===j.total, custo=Math.round(j.media*comprar);
+  const b=conjuntos[0], comprar=j.total-j.caem, cheio=j.conferidas===j.total, custo=Math.round(j.cartas.reduce((s,c)=>s+(c.compra??c.preco),0)/j.conferidas*comprar);
   const l=(n,d,v,xp)=>`<tr><td>${n}<span class="sub">${d}</span></td><td>${v===null?'falta preço':sinal(v)}</td><td>${xp}</td></tr>`;
   return `<h3>Vender ou fazer insígnia</h3><table><thead><tr><th>O que fazer</th><th>Sobra</th><th>XP</th></tr></thead><tbody>${
     l('Vender as cartas','Você fica com o saldo.',j.sobra,0)
-   +l('Guardar e completar este conjunto',cheio?`Compra as ${comprar} que faltam por uns ${rs(custo)}. Se vier repetida, custa mais.`:`Precisa comprar ${comprar} cartas, e nem todas têm preço conferido.`,cheio?-j.preco-custo:null,100)
+   +l('Guardar e completar este conjunto',cheio?`Compra as ${comprar} que faltam por uns ${rs(custo)}. Se vier repetida, custa mais.${insignia(j,1)}`:`Precisa comprar ${comprar} cartas, e nem todas têm preço conferido.`,cheio?-j.preco-custo:null,100)
    +l(`Vender e montar a de ${esc(b.nome)}`,`É a insígnia mais barata conferida: ${rs(b.custo)}.`,j.sobra-b.custo,100)}</tbody></table>
   <p class="sub"><a href="nivel.html">Ver as insígnias mais baratas</a></p>`;
 }
@@ -54,8 +54,8 @@ function lista(){
   $('#maxVal').textContent=rs(max);
   $$('[data-ordem]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ordem===ordem));
   const cmp={sobra:(a,b)=>b.sobra-a.sobra,preco:(a,b)=>a.preco-b.preco||b.sobra-a.sobra,vendas:(a,b)=>b.vendas[0]-a.vendas[0]||b.sobra-a.sobra}[ordem];
-  const l=jogos.filter(j=>j.preco<=max&&j.nome.toLowerCase().includes(q)&&(mostra||!meus.has(j.id))).sort(cmp), rapidos=l.filter(j=>!j.lenta), lentos=$('#lenta').checked?[]:l.filter(j=>j.lenta);
-  $('#lista').innerHTML=rapidos.map(linha).join('')+(lentos.length?`<p class="grupo"><b>Venda lenta</b> <span>Menos de 5 vendas em 24h em alguma carta. Pode levar mais de um dia para vender.</span></p>`+lentos.map(linha).join(''):'')||'<p class="nada">Nenhum jogo com esse filtro.</p>';
+  const l=jogos.filter(j=>j.preco<=max&&j.nome.toLowerCase().includes(q)&&(mostra||!meus.has(j.id))).sort(cmp), rapidos=l.filter(j=>!j.lenta), lentos=$('#lenta').checked?[]:l.filter(j=>j.lenta&&!j.paradas), parados=$('#lenta').checked?[]:l.filter(j=>j.paradas);
+  $('#lista').innerHTML=rapidos.map(linha).join('')+(lentos.length?`<p class="grupo"><b>Venda lenta</b> <span>Menos de 5 vendas em 24h em alguma carta. Pode levar mais de um dia para vender.</span></p>`+lentos.map(linha).join(''):'')+(parados.length?`<p class="grupo"><b>Carta sem venda</b> <span>Alguma carta não vendeu nada em 24h. O valor dela é só o que pedem no anúncio, então a sobra pode não existir.</span></p>`+parados.map(linha).join(''):'')||'<p class="nada">Nenhum jogo com esse filtro.</p>';
 }
 $('#lista').onclick=e=>{
   const b=e.target.closest('.abre'); if(!b) return;
