@@ -60,7 +60,7 @@ window.DADOS={
      "mercado": "417910-Metro Encounter (Trading Card)"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -122,7 +122,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -173,7 +173,7 @@ window.DADOS={
      "mercado": "454230-The Betrayer"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -249,7 +249,7 @@ window.DADOS={
      "mercado": "296550-Fragments 3"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -308,7 +308,7 @@ window.DADOS={
      "mercado": "390290-Snotty Bunny"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -359,7 +359,7 @@ window.DADOS={
      "mercado": "487180-Trader"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -430,7 +430,7 @@ window.DADOS={
      "mercado": "617610-Sakura"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -508,7 +508,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -569,7 +569,7 @@ window.DADOS={
      "mercado": "291130-Evil Tanuki"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -620,7 +620,7 @@ window.DADOS={
      "mercado": "494810-DVDs"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -724,7 +724,7 @@ window.DADOS={
      "mercado": "532030-Tattoo Bae"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -811,7 +811,7 @@ window.DADOS={
      "mercado": "582270-Vibration"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -921,7 +921,7 @@ window.DADOS={
      "mercado": "1422610-Final Ray"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -972,7 +972,7 @@ window.DADOS={
      "mercado": "5434670-Truth and Lies"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1023,7 +1023,7 @@ window.DADOS={
      "mercado": "234490-The Monitor"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1124,7 +1124,7 @@ window.DADOS={
      "mercado": "431260-The lost souls"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1175,7 +1175,7 @@ window.DADOS={
      "mercado": "1098270-Lost in the dark"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1246,7 +1246,7 @@ window.DADOS={
      "mercado": "279260-The Shadow"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1300,7 +1300,7 @@ window.DADOS={
      "mercado": "506780-Silent Horizon"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1356,7 +1356,7 @@ window.DADOS={
      "mercado": "753660-AtmaSphere Risk"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1421,7 +1421,7 @@ window.DADOS={
      "mercado": "80350-Rosa Blackwell"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1522,7 +1522,7 @@ window.DADOS={
      "mercado": "787070-Drown in Melting Flames"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1573,7 +1573,7 @@ window.DADOS={
      "mercado": "530920-Ruby VII"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1639,7 +1639,7 @@ window.DADOS={
      "mercado": "1797630-Perception"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1715,7 +1715,7 @@ window.DADOS={
      "mercado": "1058530-Cyborg"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1822,7 +1822,7 @@ window.DADOS={
      "mercado": "602430-Mr. Swampi"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1888,7 +1888,7 @@ window.DADOS={
      "mercado": "444800-Factory"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1939,7 +1939,7 @@ window.DADOS={
      "mercado": "383590-Flip Target"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -1990,7 +1990,7 @@ window.DADOS={
      "mercado": "500940-Amethyst (Trading Card)"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -2066,7 +2066,7 @@ window.DADOS={
      "mercado": "594130-Alex"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   },
   {
@@ -2117,9 +2117,9 @@ window.DADOS={
      "mercado": "386900-Space Cat"
     }
    ],
-   "em": "2026-12-29",
+   "em": "2026-12-30",
    "semPreco": false
   }
  ],
- "coletadoJogos": "2026-12-29"
+ "coletadoJogos": "2026-12-30"
 };
