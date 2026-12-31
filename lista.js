@@ -1,4 +1,4 @@
-window.LISTA={"em":"2026-12-31 02:17","itens":[
+window.LISTA={"em":"2026-12-31 02:19","itens":[
 [220,"Half-Life 2",8,596,1],
 [300,"Day of Defeat: Source",6,490,1],
 [440,"Team Fortress 2",9,217,1],

@@ -3583,7 +3583,7 @@ window.DADOS={
   }
  ],
  "coletadoJogos": "2026-12-31",
- "listaEm": "2026-12-31 02:17",
+ "listaEm": "2026-12-31 02:19",
  "barata": {
   "nome": "Counter-Strike 2",
   "custo": 117
