@@ -6,11 +6,15 @@ const ler=(k,p)=>{try{return JSON.parse(localStorage.getItem(k))??p}catch{return
 const gravar=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
 const loja=j=>`https://store.steampowered.com/app/${+j.id}/`;
 const arte=(u,c)=>u?`<img class="${c}" src="${esc(u+'/96fx96f')}" alt="" loading="lazy">`:`<span class="${c}"></span>`;
-const insignia=(j,n)=>{const x=j.insignias?.[n-1];return x?`<span class="insignia"><img src="${esc(x.arte)}" alt="" loading="lazy"><span><b>${esc(x.nome)}</b>Insígnia nível ${n}</span></span>`:''};
+const insignia=(j,n)=>{const x=j.insignias?.[n-1];return x?`<span class="insignia" title="${esc(x.nome)}"><img src="${esc(x.arte)}" alt="" loading="lazy"><span><b>${esc(x.nome)}</b>Insígnia nível ${n}</span></span>`:''};
 const sobra=(c,q='')=>`<span class="saldo ${c>0?'mais':''}">${c>0?'+':c<0?'−':''}${q}${num(c)}</span>`;
 // "1.234,50", "2,5" e "R$ 3" viram centavos; texto invalido vira NaN
 const centavos=t=>{t=t.trim().replace(/^R\$\s*/,'');return /^[\d.,]+$/.test(t)?Math.round(parseFloat(t.includes(',')||/^\d{1,3}(\.\d{3})+$/.test(t)?t.replace(/\./g,'').replace(',','.'):t)*100):NaN};
 const dia=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)}, curta=s=>{const [,m,d]=s.split('-').map(Number);return `${d}/${m}`};
+
+// Jogo fora da venda ou sem nenhuma carta com preco nao entra na lista
+const jogos=DADOS.jogos.filter(j=>!j.semPreco&&j.conferidas).map(j=>({...j,sobra:j.volta-j.preco,lenta:j.vendas[0]<5,paradas:j.cartas.filter(c=>!c.vendas).length}));
+const meus=new Set(ler('ja-tenho',[]));
 
 // Conjuntos com o preco de todas as cartas conferido, do mais barato ao mais caro
 const noMercado=c=>'https://steamcommunity.com/market/listings/753/'+encodeURIComponent(c.mercado);
@@ -26,5 +30,5 @@ function avisoPromo(hoje=new Date(new Date().setHours(0,0,0,0))){
 // Jogos e cartas sao conferidos em dias diferentes, entao cada um mostra a sua data
 function rodapeData(cartas,jogos){
   const dias=Math.floor((Date.now()-dia(cartas))/864e5), d=s=>curta(s).split('/').map(x=>x.padStart(2,'0')).join('/');
-  $('#data').innerHTML=`<span>${avisoPromo()}</span><span>${jogos?`Preço dos jogos: ${d(jogos)}. Das cartas: ${d(cartas)}`:`Preço das cartas: ${d(cartas)}`}${dias>1?`, há ${dias} dias`:''}</span>`;
+  $('#data').innerHTML=`<span>${avisoPromo()}.</span> <span>${jogos?`Preço dos jogos: ${d(jogos)}. Das cartas: ${d(cartas)}`:`Preço das cartas: ${d(cartas)}`}${dias>1?`, há ${dias} dias`:''}.</span>`;
 }

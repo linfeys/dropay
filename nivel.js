@@ -15,19 +15,23 @@ function plano(m){
 // A insignia muda de imagem a cada vez que e feita: mostra a que a pessoa tera no fim
 function linha({c,vezes,nivel}){
   const f=feitas[c.id]||0;
-  return `<article class="jogo"><div class="linha"><img class="capa" src="${esc(c.img)}" alt=""><div class="titulo"><b class="abre">${esc(c.nome)}</b><p class="sub">${vezes?`Faça ${vezes} ${vezes===1?'vez':'vezes'}: ${vezes*100} XP<br>Chega no nível ${nivel}`:f>=VEZES?'Já fez as 5 vezes':'Não precisa para esta meta'}</p>${insignia(c,Math.max(1,f+vezes))}</div>
-  <div class="fila soltas"><ol>${c.cartas.map(x=>`<li><a href="${esc(noMercado(x))}" target="_blank" rel="noopener" title="${esc(x.nome)}" aria-label="${esc(x.nome)}, ${rs(x.preco)}, abrir no Mercado">${arte(x.arte,'arte')}<span>${num(x.preco)}</span></a></li>`).join('')}</ol></div>
-  <div class="n preco"><span class="rotulo">Cada insígnia</span>${num(c.custo)}</div><div class="n caixa-sobra"><span class="rotulo">Total</span><span class="saldo">${vezes?num(vezes*c.custo):'0,00'}</span></div>
-  <label class="n fiz"><span class="rotulo">Já fiz</span><select data-id="${+c.id}" aria-label="Quantas vezes já fez a insígnia de ${esc(c.nome)}">${[0,1,2,3,4,5].map(n=>`<option ${n===f?'selected':''}>${n}</option>`).join('')}</select></label>
-  <a class="steam" href="https://steamcommunity.com/my/gamecards/${+c.id}/" target="_blank" rel="noopener" aria-label="Abrir a insígnia de ${esc(c.nome)} na Steam">Steam</a></div></article>`;
+  return `<details class="jogo" data-set="${+c.id}"><summary class="linha">${insignia(c,Math.max(1,f+vezes))}<div class="titulo"><b>${esc(c.nome)}</b><p class="sub">${vezes?`Faça ${vezes} ${vezes===1?'vez':'vezes'} e chega no nível ${nivel}`:`Já fez ${f} ${f===1?'vez':'vezes'}`}</p></div>
+  <div class="n preco">${rs(c.custo)} cada</div><div class="n caixa-sobra"><span class="saldo">${vezes?rs(vezes*c.custo):''}</span></div></summary>
+  <div class="aberta"><h3>${vezes>1?`Compre ${vezes} de cada carta`:'Cartas do conjunto'}</h3>
+  <ol class="soltas">${c.cartas.map(x=>`<li><a href="${esc(noMercado(x))}" target="_blank" rel="noopener">${arte(x.arte,'arte')}<span>${esc(x.nome)}</span><b>${rs(x.preco)}</b></a></li>`).join('')}</ol>
+  <div class="fatos">${insignia(c,Math.max(1,f+vezes))}<label>Quantas vezes já fiz <select data-id="${+c.id}">${[0,1,2,3,4,5].map(n=>`<option ${n===f?'selected':''}>${n}</option>`).join('')}</select></label>
+  <a href="https://steamcommunity.com/my/gamecards/${+c.id}/" target="_blank" rel="noopener">Ver a insígnia na Steam</a></div></div></details>`;
 }
+let todas=false;
 function mostrar(){
-  const p=plano(meta), xp=xpTotal(meta), n=Math.ceil(xp/100), usa=p.linhas.filter(l=>l.vezes), fora=p.linhas.filter((l,i)=>!l.vezes&&(feitas[l.c.id]||i<usa.length+5));
+  const p=plano(meta), xp=xpTotal(meta), n=Math.ceil(xp/100), usa=p.linhas.filter(l=>l.vezes), prontas=p.linhas.filter(l=>!l.vezes&&feitas[l.c.id]), corta=!todas&&usa.length>12;
   const item=(a,b,c='')=>`<div><dt>${a}</dt><dd class="${c}">${b}</dd></div>`;
-  $('#resumo').innerHTML=`<dl class="numeros">${item('Do nível '+meta.de+' ao '+meta.ate,xp.toLocaleString('pt-BR')+' XP')+item('Insígnias',n.toLocaleString('pt-BR'))+item('Custo estimado',(p.falta?'uns ':'')+rs(p.total),'forte')}</dl>`
-    +(p.falta?`<p class="falta">${p.soma} ${p.soma===1?'insígnia tem':'insígnias têm'} as cartas listadas abaixo e ${p.soma===1?'custa':'custam'} ${rs(p.custo)}. ${p.falta===1?'A outra ainda não tem':`As outras ${p.falta.toLocaleString('pt-BR')} ainda não têm`} conjunto conferido: entraram pela média de ${rs(p.media)} cada.</p>`:'');
-  $('#lista').innerHTML=usa.map(linha).join('')+(fora.length?`<p class="grupo"><b>Fora do caminho</b> <span>Outros conjuntos conferidos.</span></p>`+fora.map(linha).join(''):'');
+  $('#resumo').innerHTML=`<dl class="numeros">${item('XP que precisa',xp.toLocaleString('pt-BR'))+item('Insígnias que precisa',n.toLocaleString('pt-BR'))+item('Custo estimado',(p.falta?'uns ':'')+rs(p.total),'forte')}</dl>`
+    +(p.falta?`<p class="falta">${p.soma} ${p.soma===1?'insígnia tem':'insígnias têm'} as cartas listadas abaixo e ${p.soma===1?'custa':'custam'} ${rs(p.custo)}. ${p.falta===1?'A outra ainda não tem conjunto conferido: entrou':`As outras ${p.falta.toLocaleString('pt-BR')} ainda não têm conjunto conferido: entraram`} pela média de ${rs(p.media)} cada.</p>`:'');
+  $('#lista').innerHTML=(corta?usa.slice(0,10):usa).map(linha).join('')+(corta?`<button type="button" class="mais" id="todas">Ver os outros ${usa.length-10} jogos</button>`:'')
+    +(prontas.length?`<h2 class="prontas">Insígnias que já fiz</h2>${prontas.map(linha).join('')}`:'');
 }
+$('#lista').onclick=e=>{if(e.target.id!=='todas')return;todas=true;mostrar();$$('#lista summary')[10].focus()};
 $('#meta').onsubmit=e=>{
   e.preventDefault();
   const v=i=>{const t=$('#'+i).value.trim();return /^\d+$/.test(t)?+t:t===''?null:NaN}, de=v('de'), ate=v('ate'), xp=v('xp'), erro=t=>$('#erro').textContent=t;
@@ -36,7 +40,7 @@ $('#meta').onsubmit=e=>{
   if(xp!==null&&!(xp>=1&&xp<=xpDe(de+1))) return erro(`Do nível ${de} para o ${de+1} faltam de 1 a ${xpDe(de+1)} XP. O número certo aparece na sua página de insígnias.`);
   erro('');meta={de,ate,xp};gravar('meta',meta);mostrar();
 };
-$('#lista').onchange=e=>{const id=e.target.dataset.id;if(!id)return;feitas[id]=+e.target.value;gravar('insignias-feitas',feitas);mostrar();$(`[data-id="${id}"]`).focus()};
+$('#lista').onchange=e=>{const id=e.target.dataset.id;if(!id)return;feitas[id]=+e.target.value;gravar('insignias-feitas',feitas);mostrar();const s=$(`[data-id="${+id}"]`);if(s){s.closest('details').open=true;s.focus()}};
 $('#de').value=meta.de;$('#ate').value=meta.ate;$('#xp').value=meta.xp??'';
 rodapeData(INSIGNIAS.coletado);mostrar();
 }

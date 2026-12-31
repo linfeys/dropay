@@ -11,59 +11,27 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="folha topo">
+<header class="topo"><div class="folha">
   <a class="nome" href="./">Dropay</a>
-  <nav aria-label="Páginas"><a href="./" aria-current=page>Jogos</a><a href="nivel.html">Subir de nível</a><a href="carteira.html">Carteira</a></nav>
-  <input id="busca" type="search" placeholder="Buscar jogo" aria-label="Buscar jogo">
-  <p id="data"></p>
-</header>
-<main>
-  <section class="folha" aria-label="Lista de jogos">
-    <div class="controles">
+  <nav aria-label="Páginas"><a href="./" aria-current=page>Jogos</a><a href="nivel.html">Subir de nível</a><a href="comprar.html">Montar compra</a><a href="carteira.html">Carteira</a></nav>
+</div></header>
+<main class="folha">
+  <div class="abertura"><h1>Jogos que se pagam com as cartas</h1>
+  <p>Você compra o jogo, joga até as cartas caírem e vende no Mercado da Steam. A sobra é o que fica depois de pagar o jogo.</p></div>
+  <div class="barra-lista">
+    <input id="busca" type="search" placeholder="Buscar jogo" aria-label="Buscar jogo">
+    <details class="filtros"><summary>Filtros</summary><div>
       <div class="ordem" role="group" aria-label="Ordenar por"><span>Ordenar por</span><button data-ordem="sobra">Sobra</button><button data-ordem="preco">Preço</button><button data-ordem="vendas">Vendas em 24h</button></div>
-      <label class="faixa">Preço até <output id="maxVal"></output><input id="max" type="range" step="25"></label>
-      <label><input type="checkbox" id="lenta"> Esconder venda lenta</label>
+      <label class="faixa"><span>Preço até <output id="maxVal"></output></span><input id="max" type="range" step="25"></label>
       <label><input type="checkbox" id="tenho"> Mostrar os que já tenho</label>
-    </div>
-    <p class="nota">Nenhum jogo dá o conjunto inteiro: cai cerca de metade das cartas, por sorteio. A volta é estimada: o preço das cartas muda, e o dinheiro cai como saldo na Carteira Steam.</p>
-    <div class="linha cabeca" aria-hidden="true"><span></span><span>Jogo</span><span class="n">Preço</span><span>Cartas que caem</span><span class="n">Volta estimada</span><span class="n">Sobra</span><span class="n">Vendas em 24h</span><span></span></div>
-    <div id="lista"></div>
-  </section>
-
-  <section class="folha compra" id="compra">
-    <div>
-      <h2>Montar uma compra</h2>
-      <p>Diga quanto tem na carteira. A conta escolhe os jogos e usa o saldo das cartas vendidas na compra seguinte. Jogos de venda lenta ficam de fora.</p>
-      <form id="form">
-        <label for="grana">Saldo na carteira</label>
-        <div class="valor"><span>R$</span><input id="grana" inputmode="decimal" autocomplete="off" maxlength="7" aria-describedby="erro"><button>Calcular</button></div>
-        <div class="prontos" role="group" aria-label="Valores prontos"><button type="button" data-v="500">R$ 5</button><button type="button" data-v="1000">R$ 10</button><button type="button" data-v="2000">R$ 20</button><button type="button" data-v="5000">R$ 50</button></div>
-        <p id="erro" role="alert"></p>
-        <label><input type="radio" name="modo" value="retorno"> Só jogos que se pagam</label>
-        <label><input type="radio" name="modo" value="jogos"> Mais jogos, com volta de pelo menos 75% do preço</label>
-      </form>
-    </div>
-    <div id="resultado" aria-live="polite"></div>
-  </section>
-
-  <section class="folha explica">
-    <h2>Como a conta é feita</h2>
-    <dl>
-      <div><dt>Cartas que caem</dt><dd>Metade do conjunto, por sorteio. De 6 cartas caem 3, de 8 caem 4. Conjunto ímpar arredonda para cima: de 5 caem 3, de 15 caem 8. A Steam só fala em “cerca de metade”; o arredondamento é o que os jogadores relatam. O número certo do seu jogo aparece na sua página de insígnias.</dd></div>
-      <div><dt>Taxa do Mercado</dt><dd>Quem compra paga 15% a mais do que você recebe. A volta estimada já vem sem essa parte.</dd></div>
-      <div><dt>Venda lenta</dt><dd>Alguma carta conferida vendeu menos de 5 vezes em 24h. Pode levar mais de um dia para vender.</dd></div>
-      <div><dt>Carta sem venda</dt><dd>Alguma carta não vendeu nada em 24h. O valor dela é só o que pedem no anúncio, e pode ser que ninguém pague.</dd></div>
-      <div><dt>Nível da conta</dt><dd>Cada jogo novo conta para a insígnia de colecionador, que dá XP. Carta vendida não serve mais para montar a insígnia do jogo.</dd></div>
-    </dl>
-  </section>
-
-  <section class="folha explica">
-    <h2>Promoções da Steam</h2>
-    <dl id="promocoes"></dl>
-    <p class="sub">Datas da <a href="https://partner.steamgames.com/doc/marketing/upcoming_events" target="_blank" rel="noopener">página de eventos da Valve</a>. O preço dos jogos da lista pode mudar quando a promoção acaba.</p>
-  </section>
+    </div></details>
+    <p id="data"></p>
+  </div>
+  <div class="linha cabeca" aria-hidden="true"><span></span><span>Jogo</span><span>Cartas que caem</span><span>Insígnia</span><span class="n">Preço</span><span class="n">Sobra</span><span></span></div>
+  <div id="lista"></div>
+  <p class="nota">Os valores são estimados. As cartas caem por sorteio e o preço delas muda. O dinheiro vira saldo na Carteira Steam.</p>
 </main>
-<footer class="folha"><p>Projeto de fã, feito com ajuda de IA. Sem ligação com a Valve ou a Steam. Capas e cartas são dos donos de cada jogo. <a href="https://github.com/linfeys/dropay" target="_blank" rel="noopener">Código no GitHub</a>.</p></footer>
+<footer><div class="folha"><p><a href="como-funciona.html">Como funciona</a><a href="https://github.com/linfeys/dropay" target="_blank" rel="noopener">Código no GitHub</a></p><p>Projeto de fã, feito com ajuda de IA. Sem ligação com a Valve ou a Steam. Capas, cartas e insígnias são dos donos de cada jogo.</p></div></footer>
 <script src="dados.js"></script><script src="insignias.js"></script><script src="comum.js"></script><script src="app.js"></script>
 </body>
 </html>

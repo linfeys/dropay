@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Montar compra - Dropay</title>
+<meta name="description" content="Diga quanto tem na Carteira Steam e veja quais jogos comprar primeiro, em reais.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo"><div class="folha">
+  <a class="nome" href="./">Dropay</a>
+  <nav aria-label="Páginas"><a href="./">Jogos</a><a href="nivel.html">Subir de nível</a><a href="comprar.html" aria-current=page>Montar compra</a><a href="carteira.html">Carteira</a></nav>
+</div></header>
+<main class="folha">
+  <div class="abertura"><h1>Montar compra</h1>
+  <p>Diga quanto tem na Carteira Steam. A conta escolhe os jogos e usa o saldo das cartas vendidas na compra seguinte. Jogos de venda lenta ficam de fora.</p></div>
+  <div class="compra">
+      <form id="form">
+        <label for="grana">Saldo na carteira</label>
+        <div class="valor"><span>R$</span><input id="grana" inputmode="decimal" autocomplete="off" maxlength="7" aria-describedby="erro"><button>Calcular</button></div>
+        <div class="prontos" role="group" aria-label="Valores prontos"><button type="button" data-v="500">R$ 5</button><button type="button" data-v="1000">R$ 10</button><button type="button" data-v="2000">R$ 20</button><button type="button" data-v="5000">R$ 50</button></div>
+        <p id="erro" role="alert"></p>
+        <label><input type="radio" name="modo" value="retorno"> Só jogos que se pagam</label>
+        <label><input type="radio" name="modo" value="jogos"> Mais jogos, com volta de pelo menos 75% do preço</label>
+      </form>
+    <div id="resultado" aria-live="polite"></div>
+  </div>
+  <p class="nota" id="data"></p>
+</main>
+<footer><div class="folha"><p><a href="como-funciona.html">Como funciona</a><a href="https://github.com/linfeys/dropay" target="_blank" rel="noopener">Código no GitHub</a></p><p>Projeto de fã, feito com ajuda de IA. Sem ligação com a Valve ou a Steam. Capas, cartas e insígnias são dos donos de cada jogo.</p></div></footer>
+<script src="dados.js"></script><script src="insignias.js"></script><script src="comum.js"></script><script src="comprar.js"></script>
+</body>
+</html>

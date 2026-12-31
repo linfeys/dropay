@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Como funciona - Dropay</title>
+<meta name="description" content="Como o Dropay calcula a volta das cartas, a taxa do Mercado, o XP por nível e as datas das promoções da Steam.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo"><div class="folha">
+  <a class="nome" href="./">Dropay</a>
+  <nav aria-label="Páginas"><a href="./">Jogos</a><a href="nivel.html">Subir de nível</a><a href="comprar.html">Montar compra</a><a href="carteira.html">Carteira</a></nav>
+</div></header>
+<main class="folha">
+  <div class="abertura"><h1>Como funciona</h1>
+  <p>De onde vem cada número do site.</p></div>
+  <section class="explica"><h2>Jogos e cartas</h2><dl>
+      <div><dt>Cartas que caem</dt><dd>Metade do conjunto, por sorteio. De 6 cartas caem 3, de 8 caem 4. Conjunto ímpar arredonda para cima: de 5 caem 3, de 15 caem 8. A Steam só fala em “cerca de metade”; o arredondamento é o que os jogadores relatam. O número certo do seu jogo aparece na sua página de insígnias.</dd></div>
+      <div><dt>Taxa do Mercado</dt><dd>Quem compra paga 15% a mais do que você recebe. A volta estimada já vem sem essa parte.</dd></div>
+      <div><dt>Venda lenta</dt><dd>Alguma carta conferida vendeu menos de 5 vezes em 24h. Pode levar mais de um dia para vender.</dd></div>
+      <div><dt>Carta sem venda</dt><dd>Alguma carta não vendeu nada em 24h. O valor dela é só o que pedem no anúncio, e pode ser que ninguém pague.</dd></div>
+      <div><dt>Nível da conta</dt><dd>Cada jogo novo conta para a insígnia de colecionador, que dá XP. Carta vendida não serve mais para montar a insígnia do jogo.</dd></div>
+  </dl></section>
+  <section class="explica"><h2>Nível e insígnias</h2><dl>
+      <div><dt>XP por nível</dt><dd>Até o nível 10, cada nível pede 100 XP. Do 11 ao 20, pede 200. Do 21 ao 30, pede 300, e assim por diante.</dd></div>
+      <div><dt>XP por insígnia</dt><dd>Cada conjunto completo vira uma insígnia e dá 100 XP. Dá para repetir o mesmo jogo até 5 vezes. As cartas usadas somem.</dd></div>
+      <div><dt>Caminho mais barato</dt><dd>Toda insígnia dá o mesmo XP, então a conta usa a mais barata até 5 vezes e passa para a próxima. Só entram conjuntos com o preço de todas as cartas conferido. Pode existir algum mais barato que ainda não conferi.</dd></div>
+      <div><dt>Conta limitada</dt><dd>Quem gastou menos de US$ 5 na loja da Steam fica no nível 0 e não usa o Mercado. Veja no <a href="https://help.steampowered.com/faqs/view/71D3-35C2-AD96-AA3A" target="_blank" rel="noopener">Suporte Steam</a>.</dd></div>
+  </dl></section>
+  <section class="explica"><h2>Promoções da Steam</h2><dl id="promocoes"></dl>
+    <p class="sub">Datas da <a href="https://partner.steamgames.com/doc/marketing/upcoming_events" target="_blank" rel="noopener">página de eventos da Valve</a>. O preço dos jogos pode mudar quando a promoção acaba.</p></section>
+  <p class="nota" id="data"></p>
+</main>
+<footer><div class="folha"><p><a href="como-funciona.html">Como funciona</a><a href="https://github.com/linfeys/dropay" target="_blank" rel="noopener">Código no GitHub</a></p><p>Projeto de fã, feito com ajuda de IA. Sem ligação com a Valve ou a Steam. Capas, cartas e insígnias são dos donos de cada jogo.</p></div></footer>
+<script src="dados.js"></script><script src="insignias.js"></script><script src="comum.js"></script><script src="como-funciona.js"></script>
+</body>
+</html>
