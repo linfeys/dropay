@@ -8,7 +8,9 @@ function nivelCom({de,xp},ganho){let n=de,p=xp??xpDe(de+1);while(ganho>=p){ganho
 function plano(m){
   let falta=Math.ceil(xpTotal(m)/100), soma=0;
   const linhas=conjuntos.map(c=>{const vezes=Math.min(falta,VEZES-(feitas[c.id]||0));falta-=vezes;soma+=vezes;return {c,vezes,nivel:nivelCom(m,soma*100)}});
-  return {linhas,falta,soma,custo:linhas.reduce((s,l)=>s+l.vezes*l.c.custo,0)};
+  // shortcut: o que ainda nao tem conjunto conferido entra pela media dos conferidos, ate haver conjuntos para todos os niveis
+  const custo=linhas.reduce((s,l)=>s+l.vezes*l.c.custo,0), media=Math.round(conjuntos.reduce((s,c)=>s+c.custo,0)/conjuntos.length);
+  return {linhas,falta,soma,custo,media,total:custo+falta*media};
 }
 // A insignia muda de imagem a cada vez que e feita: mostra a que a pessoa tera no fim
 function linha({c,vezes,nivel}){
@@ -22,8 +24,8 @@ function linha({c,vezes,nivel}){
 function mostrar(){
   const p=plano(meta), xp=xpTotal(meta), n=Math.ceil(xp/100), usa=p.linhas.filter(l=>l.vezes), fora=p.linhas.filter((l,i)=>!l.vezes&&(feitas[l.c.id]||i<usa.length+5));
   const item=(a,b,c='')=>`<div><dt>${a}</dt><dd class="${c}">${b}</dd></div>`;
-  $('#resumo').innerHTML=`<dl class="numeros">${item('Do nível '+meta.de+' ao '+meta.ate,xp.toLocaleString('pt-BR')+' XP')+item('Insígnias',n)+item(p.falta?`Custo estimado de ${p.soma}`:'Custo estimado',rs(p.custo),'forte')}</dl>`
-    +(p.falta?`<p class="falta">Com os conjuntos conferidos dá para fazer ${p.soma} ${p.soma===1?'insígnia':'insígnias'} e chegar no nível ${nivelCom(meta,p.soma*100)}. ${p.falta===1?'Falta 1, que ainda não tem':`Faltam ${p.falta}, que ainda não têm`} preço conferido e não ${p.falta===1?'entra':'entram'} no custo.</p>`:'');
+  $('#resumo').innerHTML=`<dl class="numeros">${item('Do nível '+meta.de+' ao '+meta.ate,xp.toLocaleString('pt-BR')+' XP')+item('Insígnias',n.toLocaleString('pt-BR'))+item('Custo estimado',(p.falta?'uns ':'')+rs(p.total),'forte')}</dl>`
+    +(p.falta?`<p class="falta">${p.soma} ${p.soma===1?'insígnia tem':'insígnias têm'} as cartas listadas abaixo e ${p.soma===1?'custa':'custam'} ${rs(p.custo)}. ${p.falta===1?'A outra ainda não tem':`As outras ${p.falta.toLocaleString('pt-BR')} ainda não têm`} conjunto conferido: entraram pela média de ${rs(p.media)} cada.</p>`:'');
   $('#lista').innerHTML=usa.map(linha).join('')+(fora.length?`<p class="grupo"><b>Fora do caminho</b> <span>Outros conjuntos conferidos.</span></p>`+fora.map(linha).join(''):'');
 }
 $('#meta').onsubmit=e=>{

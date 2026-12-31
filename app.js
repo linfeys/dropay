@@ -35,14 +35,14 @@ function vender(j){
   const l=(n,d,v,xp)=>`<tr><td>${n}<span class="sub">${d}</span></td><td>${v===null?'falta preço':sinal(v)}</td><td>${xp}</td></tr>`;
   return `<h3>Vender ou fazer insígnia</h3><table><thead><tr><th>O que fazer</th><th>Sobra</th><th>XP</th></tr></thead><tbody>${
     l('Vender as cartas','Você fica com o saldo.',j.sobra,0)
-   +l('Guardar e completar este conjunto',cheio?`Compra as ${comprar} que faltam por uns ${rs(custo)}. Se vier repetida, custa mais.${insignia(j,1)}`:`Precisa comprar ${comprar} cartas, e nem todas têm preço conferido.`,cheio?-j.preco-custo:null,100)
+   +l('Guardar e completar este conjunto',cheio?`Compra as ${comprar} que faltam por uns ${rs(custo)}. Se vier repetida, custa mais.`:`Precisa comprar ${comprar} cartas, e nem todas têm preço conferido.`,cheio?-j.preco-custo:null,100)
    +l(`Vender e montar a de ${esc(b.nome)}`,`É a insígnia mais barata conferida: ${rs(b.custo)}.`,j.sobra-b.custo,100)}</tbody></table>
   <p class="sub"><a href="nivel.html">Ver as insígnias mais baratas</a></p>`;
 }
 function linha(j){
   const [a,b]=j.vendas, on=aberto===j.id;
   return `<article class="jogo ${on?'aberto':''}" data-id="${+j.id}"><div class="linha"><img class="capa" src="${esc(j.img)}" alt="">
-  <div class="titulo"><button class="abre" aria-expanded="${on}" aria-controls="c${+j.id}">${esc(j.nome)}</button><p class="sub">Caem ${j.caem} de ${j.total} cartas<br>${paga(j)}</p></div>
+  <div class="titulo"><button class="abre" aria-expanded="${on}" aria-controls="c${+j.id}">${esc(j.nome)}</button><p class="sub">Caem ${j.caem} de ${j.total} cartas<br>${paga(j)}</p>${insignia(j,1)}</div>
   <div class="n preco"><span class="rotulo">Preço</span>${num(j.preco)}</div>${fila(j)}
   <div class="n volta"><span class="rotulo">Volta estimada</span>${num(j.volta)}</div><div class="n caixa-sobra"><span class="rotulo">Sobra</span>${sobra(j.sobra)}</div>
   <div class="n vende"><span class="rotulo">Vendas em 24h</span>${b===0?'nenhuma':(a===b?a:`${a} a ${b}`)+' <small>por carta</small>'}</div>

@@ -1,7 +1,7 @@
 // Usado por todas as paginas
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
-const num=c=>(Math.abs(c)/100).toFixed(2).replace('.',','), rs=c=>(c<0?'−':'')+'R$ '+num(c);
+const num=c=>(Math.abs(c)/100).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}), rs=c=>(c<0?'−':'')+'R$ '+num(c);
 const ler=(k,p)=>{try{return JSON.parse(localStorage.getItem(k))??p}catch{return p}};
 const gravar=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
 const loja=j=>`https://store.steampowered.com/app/${+j.id}/`;
