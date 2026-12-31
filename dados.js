@@ -83,7 +83,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -106,7 +106,8 @@ window.DADOS={
      "nome": "Hardcore Street Warrior",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/417910/0f6a8fab00a857437fd299e88ac3b675e5ed11a5.png"
     }
-   ]
+   ],
+   "conjunto": 908
   },
   {
    "id": 745740,
@@ -167,7 +168,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -190,7 +191,8 @@ window.DADOS={
      "nome": "I am a disco devil",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/745740/aa1a4845bdec78e3f0a63c750706ae58257e3920.png"
     }
-   ]
+   ],
+   "conjunto": 490
   },
   {
    "id": 454230,
@@ -255,7 +257,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -278,7 +280,8 @@ window.DADOS={
      "nome": "Betrayer",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/454230/47fc1491ac1fe6756f1cb1aa4210e276277ce052.png"
     }
-   ]
+   ],
+   "conjunto": 641
   },
   {
    "id": 296550,
@@ -385,7 +388,7 @@ window.DADOS={
      "mercado": "296550-Castles in the Wind"
     }
    ],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -408,7 +411,8 @@ window.DADOS={
      "nome": "Golden dream",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/296550/9894ef1da29f78e279b54437bd1f79b630ff6700.png"
     }
-   ]
+   ],
+   "conjunto": 930
   },
   {
    "id": 390290,
@@ -481,7 +485,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -504,7 +508,8 @@ window.DADOS={
      "nome": "Energy Saver",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/390290/76d781300b970177bbf7869aa6dbe319953cb832.png"
     }
-   ]
+   ],
+   "conjunto": 507
   },
   {
    "id": 487180,
@@ -569,7 +574,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -592,7 +597,8 @@ window.DADOS={
      "nome": "Leader",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/487180/34f827d64ca4d84e06cdf2213e83bc21f8b3a85d.png"
     }
-   ]
+   ],
+   "conjunto": 457
   },
   {
    "id": 617610,
@@ -693,7 +699,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -716,7 +722,8 @@ window.DADOS={
      "nome": "5 petals",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/617610/1fdca560a54066c13e5b0c94daaff6258d3d7d2d.png"
     }
-   ]
+   ],
+   "conjunto": 540
   },
   {
    "id": 400740,
@@ -793,7 +800,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -816,7 +823,8 @@ window.DADOS={
      "nome": "Hospital",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/400740/f9121dbbc4abc3ac5b7a337c520128112999ba3c.png"
     }
-   ]
+   ],
+   "conjunto": 524
   },
   {
    "id": 291130,
@@ -899,7 +907,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -922,7 +930,8 @@ window.DADOS={
      "nome": "... kidnapped by the wrong woman:",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/291130/f9b510486b35a6e735f5c48c6897221362513555.png"
     }
-   ]
+   ],
+   "conjunto": 663
   },
   {
    "id": 494810,
@@ -987,7 +996,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -1010,7 +1019,8 @@ window.DADOS={
      "nome": "Purple Fuse",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/494810/c84e4fdfad0f94da1b516323531b6c1273be1baf.png"
     }
-   ]
+   ],
+   "conjunto": 451
   },
   {
    "id": 532030,
@@ -1164,7 +1174,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -1187,7 +1197,8 @@ window.DADOS={
      "nome": "Master Dream Dealer",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/532030/c408fa86034088a2f771de6629be354a40304584.png"
     }
-   ]
+   ],
+   "conjunto": 479
   },
   {
    "id": 582270,
@@ -1304,7 +1315,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -1327,7 +1338,8 @@ window.DADOS={
      "nome": "Space",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/582270/8fcd07947f418550a7cf2c28924b3c446f16e900.png"
     }
-   ]
+   ],
+   "conjunto": 902
   },
   {
    "id": 1422610,
@@ -1479,7 +1491,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -1502,7 +1514,8 @@ window.DADOS={
      "nome": "Aurora Badge LV5",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/1422610/e7ca18043d7ca7f25f9fd6fd32ed61659c5828a3.png"
     }
-   ]
+   ],
+   "conjunto": 585
   },
   {
    "id": 5434670,
@@ -1567,7 +1580,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -1590,7 +1603,8 @@ window.DADOS={
      "nome": "Alien Scholar",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/5434670/2320b9ee06992beb5b0b9094a0359e3bd80f7141.png"
     }
-   ]
+   ],
+   "conjunto": 485
   },
   {
    "id": 234490,
@@ -1655,7 +1669,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -1678,7 +1692,8 @@ window.DADOS={
      "nome": "lvl 5 - Rush Bros.",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/234490/59d345b689b8c828304e464874644c2571f04b82.png"
     }
-   ]
+   ],
+   "conjunto": 524
   },
   {
    "id": 431260,
@@ -1833,7 +1848,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -1856,7 +1871,8 @@ window.DADOS={
      "nome": "Sapphire Winged Order of Merit of the 5th stage",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/431260/4f734f29046c7a3f3f6fe6b62151004da44e3629.png"
     }
-   ]
+   ],
+   "conjunto": 496
   },
   {
    "id": 1098270,
@@ -1921,7 +1937,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -1944,7 +1960,8 @@ window.DADOS={
      "nome": "Access level 5",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/1098270/800b6f0d906ef8c3ff603f1d56223ee57fc83003.png"
     }
-   ]
+   ],
+   "conjunto": 429
   },
   {
    "id": 279260,
@@ -2045,7 +2062,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -2068,7 +2085,8 @@ window.DADOS={
      "nome": "Typhon",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/279260/5a0f77d92e0c5964e3196df0cc5e31c7b33f3ed6.png"
     }
-   ]
+   ],
+   "conjunto": 546
   },
   {
    "id": 506780,
@@ -2132,7 +2150,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -2155,7 +2173,8 @@ window.DADOS={
      "nome": "Cool Panda",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/506780/cd2460db6c2fb19ec7215fe7f7d03a72d6eb02e7.png"
     }
-   ]
+   ],
+   "conjunto": 407
   },
   {
    "id": 753660,
@@ -2229,7 +2248,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -2252,7 +2271,8 @@ window.DADOS={
      "nome": "AtmaSphere Level 5",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/753660/5db8b07c87588be53e2789b8c9af36fb55b65661.png"
     }
-   ]
+   ],
+   "conjunto": 529
   },
   {
    "id": 80350,
@@ -2323,7 +2343,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -2346,7 +2366,8 @@ window.DADOS={
      "nome": "Level 5",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/80350/1b96f5cf9f1cdb74a93ffd6dab69c0995eca1597.png"
     }
-   ]
+   ],
+   "conjunto": 624
   },
   {
    "id": 787070,
@@ -2501,7 +2522,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -2524,7 +2545,8 @@ window.DADOS={
      "nome": "Boss",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/787070/72607f65f0f9e10f301b07093ebc15f09a1be356.png"
     }
-   ]
+   ],
+   "conjunto": 546
   },
   {
    "id": 530920,
@@ -2589,7 +2611,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -2612,7 +2634,8 @@ window.DADOS={
      "nome": "Explorer",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/530920/d9ddb229e7681dece517d125fcea57b2192f4bfb.png"
     }
-   ]
+   ],
+   "conjunto": 434
   },
   {
    "id": 1797630,
@@ -2704,7 +2727,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -2727,7 +2750,8 @@ window.DADOS={
      "nome": "Ace",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/1797630/e2a354a854d7391f8af890454cff3a316401241c.png"
     }
-   ]
+   ],
+   "conjunto": 529
   },
   {
    "id": 1058530,
@@ -2837,7 +2861,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -2860,7 +2884,8 @@ window.DADOS={
      "nome": "Saint",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/1058530/7636f03b07b4175159ddf3a42928dc78e37f7cd4.png"
     }
-   ]
+   ],
+   "conjunto": 462
   },
   {
    "id": 602430,
@@ -3013,7 +3038,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -3036,7 +3061,8 @@ window.DADOS={
      "nome": "Elephant Ronin",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/602430/680c94d9b47c67057836f7d3a9b80e026d9a13f1.png"
     }
-   ]
+   ],
+   "conjunto": 936
   },
   {
    "id": 444800,
@@ -3128,7 +3154,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -3151,7 +3177,8 @@ window.DADOS={
      "nome": "Actress",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/444800/fa8c0c3e34220507146c73c78f55618fbe02e1a0.png"
     }
-   ]
+   ],
+   "conjunto": 1448
   },
   {
    "id": 383590,
@@ -3216,7 +3243,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -3239,7 +3266,8 @@ window.DADOS={
      "nome": "Distinguished Expert",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/383590/a90683288cd6eb0d4479a2892db337091b4ccfaf.png"
     }
-   ]
+   ],
+   "conjunto": 696
   },
   {
    "id": 500940,
@@ -3304,7 +3332,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -3327,7 +3355,8 @@ window.DADOS={
      "nome": "Mole",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/500940/c600c134d6d3efee33d3241ea976451742d73395.png"
     }
-   ]
+   ],
+   "conjunto": 780
   },
   {
    "id": 594130,
@@ -3437,7 +3466,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -3460,7 +3489,8 @@ window.DADOS={
      "nome": "Rebel General",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/594130/0fd5e64c03df1b20ee67183a5743af966c87ec0e.png"
     }
-   ]
+   ],
+   "conjunto": 2245
   },
   {
    "id": 386900,
@@ -3525,7 +3555,7 @@ window.DADOS={
     }
    ],
    "outras": [],
-   "em": "2026-12-30",
+   "em": "2026-12-31",
    "semPreco": false,
    "insignias": [
     {
@@ -3548,8 +3578,14 @@ window.DADOS={
      "nome": "Space Cat",
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/386900/2e35caf334f516bfc6cdda6e8e02a47cc6a7b6fd.png"
     }
-   ]
+   ],
+   "conjunto": 1309
   }
  ],
- "coletadoJogos": "2026-12-30"
+ "coletadoJogos": "2026-12-31",
+ "listaEm": "2026-12-31 02:17",
+ "barata": {
+  "nome": "Counter-Strike 2",
+  "custo": 117
+ }
 };

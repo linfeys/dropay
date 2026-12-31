@@ -29,7 +29,7 @@ $('#novo').onsubmit=e=>{
   if(!(pago>=0&&pago<=100000)) return erro('Digite o preço que pagou, como 1,74.');
   if(itens.some(x=>x.nome.toLowerCase()===nome.toLowerCase())) return erro('Esse jogo já está na carteira.');
   erro('');itens.unshift(j?{id:j.id,nome:j.nome,pago,vendas:[],caem:j.caem,volta:j.volta}:{nome,pago,vendas:[]});
-  if(j) gravar('ja-tenho',[...new Set([...ler('ja-tenho',[]),j.id])]);
+  if(j) gravar('ja-tenho',[...meus.add(j.id)]);
   e.target.reset();guardar();
 };
 $('#lista').onsubmit=e=>{

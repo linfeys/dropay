@@ -9,11 +9,13 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script src="tema.js"></script>
 </head>
 <body>
 <header class="topo"><div class="folha">
   <a class="nome" href="./">Dropay</a>
-  <nav aria-label="Páginas"><a href="./">Jogos</a><a href="nivel.html">Subir de nível</a><a href="comprar.html">Montar compra</a><a href="carteira.html">Carteira</a></nav>
+  <nav aria-label="Páginas"><a href="./">Jogos</a><a href="insignias.html">Insígnias</a><a href="nivel.html">Subir de nível</a><a href="comprar.html">Comprar</a><a href="carteira.html">Carteira</a></nav>
+  <button type="button" id="tema"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="lua" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/><path class="sol" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
 </div></header>
 <main class="folha">
   <div class="abertura"><h1>Como funciona</h1>
@@ -28,7 +30,7 @@
   <section class="explica"><h2>Nível e insígnias</h2><dl>
       <div><dt>XP por nível</dt><dd>Até o nível 10, cada nível pede 100 XP. Do 11 ao 20, pede 200. Do 21 ao 30, pede 300, e assim por diante.</dd></div>
       <div><dt>XP por insígnia</dt><dd>Cada conjunto completo vira uma insígnia e dá 100 XP. Dá para repetir o mesmo jogo até 5 vezes. As cartas usadas somem.</dd></div>
-      <div><dt>Caminho mais barato</dt><dd>Toda insígnia dá o mesmo XP, então a conta usa a mais barata até 5 vezes e passa para a próxima. Só entram conjuntos com o preço de todas as cartas conferido. Pode existir algum mais barato que ainda não conferi.</dd></div>
+      <div><dt>Caminho mais barato</dt><dd>Toda insígnia dá o mesmo XP, então a conta usa a mais barata até 5 vezes e passa para a próxima. Entram todos os jogos com as cartas à venda. Preço com "uns" vem da lista em dólar da <a href="https://www.steamcardexchange.net/index.php?badgeprices" target="_blank" rel="noopener">Steam Card Exchange</a>, convertido pela relação medida com 102 conjuntos conferidos em reais. Costuma errar menos de 10%. Preço conferido na Steam vale 7 dias; depois disso, entra a estimativa, lida a cada hora.</dd></div>
       <div><dt>Conta limitada</dt><dd>Quem gastou menos de US$ 5 na loja da Steam fica no nível 0 e não usa o Mercado. Veja no <a href="https://help.steampowered.com/faqs/view/71D3-35C2-AD96-AA3A" target="_blank" rel="noopener">Suporte Steam</a>.</dd></div>
   </dl></section>
   <section class="explica"><h2>Promoções da Steam</h2><dl id="promocoes"></dl>

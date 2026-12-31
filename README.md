@@ -8,6 +8,7 @@ Jogos baratos da Steam e quanto as cartas de cada um devolvem, em reais. Para qu
 
 ## O que tem
 
+- **Insígnias:** preço da insígnia de cada jogo, da mais barata para a mais cara.
 - **Jogos:** preço, cartas que caem, volta estimada e sobra. Clicar no jogo abre a conta inteira.
 - **Subir de nível:** você diz seu nível e onde quer chegar. O site mostra as insígnias mais baratas para isso.
 - **Carteira:** anote o que pagou e o que recebeu, e compare com a estimativa. Fica salva só no seu navegador.
@@ -22,7 +23,8 @@ Jogos baratos da Steam e quanto as cartas de cada um devolvem, em reais. Para qu
 
 ## De onde vêm os preços
 
-- **Jogos:** `robo/precos.py` consulta a loja da Steam uma vez por dia.
+- **Jogos:** `robo/precos.py` consulta a loja da Steam a cada hora.
+- **Insígnias:** `robo/lista.py` lê a cada hora a [lista da Steam Card Exchange](https://www.steamcardexchange.net/index.php?badgeprices), em dólar, e estima o valor em reais. No site, preço com "uns" é estimado. Preço de carta conferido na Steam vale 7 dias; depois disso, entra a estimativa.
 - **Cartas:** conferidas à mão no Mercado da Steam. O site mostra a data.
 
 ## Rodar no seu computador

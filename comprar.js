@@ -1,5 +1,7 @@
 {
 let modo=ler('modo','retorno'), grana=ler('grana',1000);
+if(!['retorno','jogos'].includes(modo)) modo='retorno';
+if(!(Number.isInteger(grana)&&grana>=100&&grana<=50000)) grana=1000;
 // Mochila 0/1: a melhor combinacao que cabe no saldo
 function escolher(lista,saldo,valor){
   const est=new Map([[0,{v:0,itens:[]}]]);
