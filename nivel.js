@@ -19,7 +19,7 @@ function linha({c,vezes,nivel}){
   <div class="n preco">${rs(c.custo)} cada</div><div class="n caixa-sobra"><span class="saldo">${vezes?rs(vezes*c.custo):''}</span></div></summary>
   <div class="aberta"><h3>${vezes>1?`Compre ${vezes} de cada carta`:'Cartas do conjunto'}</h3>
   <ol class="soltas">${c.cartas.map(x=>`<li><a href="${esc(noMercado(x))}" target="_blank" rel="noopener">${arte(x.arte,'arte')}<span>${esc(x.nome)}</span><b>${rs(x.preco)}</b></a></li>`).join('')}</ol>
-  <div class="fatos">${insignia(c,Math.max(1,f+vezes))}<label>Quantas vezes já fiz <select data-id="${+c.id}">${[0,1,2,3,4,5].map(n=>`<option ${n===f?'selected':''}>${n}</option>`).join('')}</select></label>
+  ${niveis(c)}<div class="fatos"><label>Quantas vezes já fiz <select data-id="${+c.id}">${[0,1,2,3,4,5].map(n=>`<option ${n===f?'selected':''}>${n}</option>`).join('')}</select></label>
   <a href="https://steamcommunity.com/my/gamecards/${+c.id}/" target="_blank" rel="noopener">Ver a insígnia na Steam</a></div></div></details>`;
 }
 let todas=false;

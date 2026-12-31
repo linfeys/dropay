@@ -5,7 +5,8 @@ function paga(j){const n=Math.ceil(j.preco*j.caem/j.volta);return n<=j.caem?`Se 
 function conta(j){
   const bruto=Math.round(j.volta*1.15), falta=j.total-j.conferidas, l=(a,b,c='')=>`<div class="${c}"><span>${a}</span><span>${b}</span></div>`;
   const [a,b]=j.vendas;
-  return `<div class="fatos">${insignia(j,1)}<p><b>${paga(j)}</b>${b?`${a===b?a:`${a} a ${b}`} vendas em 24h por carta`:'Nenhuma carta vendida em 24h'}</p><a href="${loja(j)}" target="_blank" rel="noopener">Ver na loja da Steam</a></div>
+  return `<div class="fatos"><p><b>${paga(j)}</b>${b?`${a===b?a:`${a} a ${b}`} vendas em 24h por carta`:'Nenhuma carta vendida em 24h'}</p><a href="${loja(j)}" target="_blank" rel="noopener">Ver na loja da Steam</a></div>
+  <div class="evolui">${niveis(j)}</div>
   <div class="dentro"><div><h3>Valor de cada carta do conjunto</h3><p class="sub antes">Você recebe só ${j.caem} das ${j.total}, por sorteio. Pode vir repetida.</p><table><thead><tr><th>Carta</th><th>Preço</th><th>Você recebe</th><th>Vendas em 24h</th></tr></thead><tbody>${j.cartas.map(c=>{const r=Math.round(c.preco/1.15);return `<tr><td><span class="carta">${arte(c.arte,'')}${esc(c.nome)}</span></td><td>${num(c.preco)}</td><td>${num(r)}</td><td>${c.vendas||'nenhuma'}</td></tr>`}).join('')}</tbody></table>
   <p class="sub">${falta?`Falta conferir o preço de ${falta} das ${j.total} cartas do conjunto. A média usa só ${j.conferidas===1?'a carta acima':`as ${j.conferidas} acima`}, então a volta pode mudar bastante.`:`As ${j.total} cartas do conjunto tiveram o preço conferido.`}</p></div>
   <div><h3>Conta do jogo</h3><div class="soma">${l('Preço médio da carta',rs(j.media))+l('Cartas que caem',`${j.caem} de ${j.total}`)+l('Total no Mercado',rs(bruto))+l('Taxa do Mercado',rs(j.volta-bruto))+l('Volta estimada',rs(j.volta),'total')+l('Preço do jogo',rs(-j.preco))+l('Sobra',sobra(j.sobra,'R$ '),'total')}</div>

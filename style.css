@@ -63,6 +63,8 @@ td{text-align:right;padding:7px 0 7px 16px;border-top:1px solid var(--fio);white
 th:first-child,td:first-child{text-align:left;padding-left:0;white-space:normal}td .sub{display:block;margin:2px 0 0!important}td .insignia{margin-top:8px}
 .carta{display:flex;align-items:center;gap:12px}.carta img{width:28px;height:33px;object-fit:cover;border-radius:2px;flex:none}
 .soma{font-size:15px}.soma div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid var(--fio)}.soma .total{font-weight:600}
+.evolui{padding:24px 20px 0}
+.niveis{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:16px;margin-bottom:20px}.niveis li{font-size:14px;line-height:1.35}.niveis img{display:block;width:80px;height:80px;padding:6px;background:var(--topo);border-radius:6px;object-fit:contain;margin-bottom:8px}.niveis span{display:block;color:var(--suave);font-size:13px}.niveis b{font-weight:600;overflow-wrap:anywhere}
 /* nivel */
 .numeros{display:flex;flex-wrap:wrap;gap:16px 64px;margin:28px 0 16px;padding:20px 24px;background:var(--leve);border-radius:8px}.numeros dt{font-size:14px;color:var(--suave)}.numeros dd,.numeros .saldo{font-size:28px;line-height:1.25;font-weight:600;letter-spacing:-.01em}
 .falta{color:var(--suave);max-width:76ch;margin-bottom:8px}
@@ -97,7 +99,7 @@ summary.linha{grid-template-columns:48px minmax(0,1fr) 120px 120px 14px}summary 
 article>.linha>.preco{position:absolute;right:26px;top:14px;font-size:13px;color:var(--suave)}article>.linha>.preco::before{content:"custa "}article>.linha>.caixa-sobra{padding-top:18px}
 .arte{width:29px;height:34px}.linha .insignia img{width:40px;height:40px}
 summary.linha.linha{grid-template-columns:40px minmax(0,1fr) auto 14px}.jogo summary.linha>*{grid-area:auto!important}summary.linha .preco{display:none}
-.aberta{padding-left:0}.dentro{padding-inline:0}.fatos{padding:14px 16px}.fatos>a{margin:0}
+.aberta{padding-left:0}.dentro,.evolui{padding-inline:0}.fatos{padding:14px 16px}.fatos>a{margin:0}
 .campos label{flex:1 1 130px}.campos input,.campos .largo input{width:100%}.campos .largo,.campos button{flex:1 1 100%}
 .numeros{gap:12px 28px;padding:16px}.numeros dd,.numeros .saldo{font-size:22px}
 .explica dl{grid-template-columns:minmax(0,1fr)}td{padding-left:10px}th{padding-left:10px}}

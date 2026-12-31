@@ -7,6 +7,8 @@ const gravar=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}c
 const loja=j=>`https://store.steampowered.com/app/${+j.id}/`;
 const arte=(u,c)=>u?`<img class="${c}" src="${esc(u+'/96fx96f')}" alt="" loading="lazy">`:`<span class="${c}"></span>`;
 const insignia=(j,n)=>{const x=j.insignias?.[n-1];return x?`<span class="insignia" title="${esc(x.nome)}"><img src="${esc(x.arte)}" alt="" loading="lazy"><span><b>${esc(x.nome)}</b>Insígnia nível ${n}</span></span>`:''};
+// Cada nivel da insignia tem nome e imagem proprios
+const niveis=j=>j.insignias?.length?`<h3>A insígnia em cada nível</h3><ol class="niveis">${j.insignias.map((x,i)=>`<li><img src="${esc(x.arte)}" alt="" loading="lazy"><span>Nível ${i+1}</span><b>${esc(x.nome)}</b></li>`).join('')}</ol>`:'';
 const sobra=(c,q='')=>`<span class="saldo ${c>0?'mais':''}">${c>0?'+':c<0?'−':''}${q}${num(c)}</span>`;
 // "1.234,50", "2,5" e "R$ 3" viram centavos; texto invalido vira NaN
 const centavos=t=>{t=t.trim().replace(/^R\$\s*/,'');return /^[\d.,]+$/.test(t)?Math.round(parseFloat(t.includes(',')||/^\d{1,3}(\.\d{3})+$/.test(t)?t.replace(/\./g,'').replace(',','.'):t)*100):NaN};
