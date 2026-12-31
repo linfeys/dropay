@@ -1,8 +1,8 @@
-name: Atualizar o preço dos jogos
+name: Atualizar os preços
 
 on:
   schedule:
-    - cron: '23 9 * * *' # todo dia, 6h23 em Brasilia
+    - cron: '23 * * * *' # a cada 1 hora
   workflow_dispatch:
 
 permissions:
@@ -17,13 +17,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: python3 robo/precos.py
+      - run: python3 robo/lista.py
+        continue-on-error: true # sem resposta: fica a lista anterior
       - name: Gravar se mudou
         run: |
-          if ! git diff --quiet -- dados.js; then
+          if ! git diff --quiet -- dados.js lista.js; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'Atualiza o preço dos jogos' -- dados.js
+            git commit -m 'Atualiza os preços' -- dados.js lista.js
             git push
           fi
