@@ -192,7 +192,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/745740/aa1a4845bdec78e3f0a63c750706ae58257e3920.png"
     }
    ],
-   "conjunto": 490
+   "conjunto": 473
   },
   {
    "id": 454230,
@@ -509,7 +509,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/390290/76d781300b970177bbf7869aa6dbe319953cb832.png"
     }
    ],
-   "conjunto": 507
+   "conjunto": 501
   },
   {
    "id": 487180,
@@ -723,7 +723,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/617610/1fdca560a54066c13e5b0c94daaff6258d3d7d2d.png"
     }
    ],
-   "conjunto": 540
+   "conjunto": 551
   },
   {
    "id": 400740,
@@ -1020,7 +1020,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/494810/c84e4fdfad0f94da1b516323531b6c1273be1baf.png"
     }
    ],
-   "conjunto": 451
+   "conjunto": 429
   },
   {
    "id": 532030,
@@ -1515,7 +1515,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/1422610/e7ca18043d7ca7f25f9fd6fd32ed61659c5828a3.png"
     }
    ],
-   "conjunto": 585
+   "conjunto": 563
   },
   {
    "id": 5434670,
@@ -1604,7 +1604,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/5434670/2320b9ee06992beb5b0b9094a0359e3bd80f7141.png"
     }
    ],
-   "conjunto": 485
+   "conjunto": 780
   },
   {
    "id": 234490,
@@ -1961,7 +1961,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/1098270/800b6f0d906ef8c3ff603f1d56223ee57fc83003.png"
     }
    ],
-   "conjunto": 429
+   "conjunto": 434
   },
   {
    "id": 279260,
@@ -2174,7 +2174,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/506780/cd2460db6c2fb19ec7215fe7f7d03a72d6eb02e7.png"
     }
    ],
-   "conjunto": 407
+   "conjunto": 412
   },
   {
    "id": 753660,
@@ -2367,7 +2367,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/80350/1b96f5cf9f1cdb74a93ffd6dab69c0995eca1597.png"
     }
    ],
-   "conjunto": 624
+   "conjunto": 613
   },
   {
    "id": 787070,
@@ -2546,7 +2546,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/787070/72607f65f0f9e10f301b07093ebc15f09a1be356.png"
     }
    ],
-   "conjunto": 546
+   "conjunto": 568
   },
   {
    "id": 530920,
@@ -2635,7 +2635,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/530920/d9ddb229e7681dece517d125fcea57b2192f4bfb.png"
     }
    ],
-   "conjunto": 434
+   "conjunto": 418
   },
   {
    "id": 1797630,
@@ -2751,7 +2751,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/1797630/e2a354a854d7391f8af890454cff3a316401241c.png"
     }
    ],
-   "conjunto": 529
+   "conjunto": 524
   },
   {
    "id": 1058530,
@@ -2885,7 +2885,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/1058530/7636f03b07b4175159ddf3a42928dc78e37f7cd4.png"
     }
    ],
-   "conjunto": 462
+   "conjunto": 446
   },
   {
    "id": 602430,
@@ -3062,7 +3062,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/602430/680c94d9b47c67057836f7d3a9b80e026d9a13f1.png"
     }
    ],
-   "conjunto": 936
+   "conjunto": 930
   },
   {
    "id": 444800,
@@ -3178,7 +3178,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/444800/fa8c0c3e34220507146c73c78f55618fbe02e1a0.png"
     }
    ],
-   "conjunto": 1448
+   "conjunto": 1392
   },
   {
    "id": 383590,
@@ -3356,7 +3356,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/500940/c600c134d6d3efee33d3241ea976451742d73395.png"
     }
    ],
-   "conjunto": 780
+   "conjunto": 785
   },
   {
    "id": 594130,
@@ -3490,7 +3490,7 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/594130/0fd5e64c03df1b20ee67183a5743af966c87ec0e.png"
     }
    ],
-   "conjunto": 2245
+   "conjunto": 2239
   },
   {
    "id": 386900,
@@ -3579,13 +3579,13 @@ window.DADOS={
      "arte": "https://shared.akamai.steamstatic.com/community_assets/images/items/386900/2e35caf334f516bfc6cdda6e8e02a47cc6a7b6fd.png"
     }
    ],
-   "conjunto": 1309
+   "conjunto": 1303
   }
  ],
  "coletadoJogos": "2026-12-31",
- "listaEm": "2026-12-31 02:19",
+ "listaEm": "2026-12-31 10:20",
  "barata": {
   "nome": "Counter-Strike 2",
-  "custo": 117
+  "custo": 139
  }
 };
